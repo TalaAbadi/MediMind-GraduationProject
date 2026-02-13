@@ -1,0 +1,251 @@
+display_name,icd10_code,icd_title,category,source
+Hypertension,I10,Essential (primary) hypertension,Cardiovascular,must
+Type 2 diabetes mellitus,E11.9,Type 2 diabetes mellitus: Without complications,Metabolic,must
+Obesity,E66.9,"Obesity, unspecified",Metabolic,must
+Hyperlipidaemia,E78.5,"Hyperlipidaemia, unspecified",Metabolic,must
+Ischaemic stroke,I63.9,"Cerebral infarction, unspecified",Cardiovascular,must
+Heart failure,I50.9,"Heart failure, unspecified",Cardiovascular,must
+COPD,J44.9,"Chronic obstructive pulmonary disease, unspecified",Respiratory,must
+Acute upper respiratory infection,J06.9,"Acute upper respiratory infection, unspecified",Respiratory,must
+Pneumonia,J18.9,"Pneumonia, unspecified",Respiratory,must
+Acute bronchitis,J20.9,"Acute bronchitis, unspecified",Respiratory,must
+Low back pain,M54.5,Low back pain,Musculoskeletal,must
+Neck pain,M54.2,Cervicalgia,Musculoskeletal,must
+Headache,R51,Headache,Neurological,must
+Migraine,G43.9,"Migraine, unspecified",Neurological,must
+Depressive disorder,F32.9,"Depressive episode, unspecified",Mental health,must
+Anxiety disorder,F41.9,"Anxiety disorder, unspecified",Mental health,must
+Iron deficiency anaemia,D50.9,"Iron deficiency anaemia, unspecified",Hematologic,must
+Gastro-oesophageal reflux disease,K21.9,Gastro-oesophageal reflux disease without oesophagitis,Gastrointestinal,must
+"Gastroenteritis/colitis (noninfective), unspecified",K52.9,"Noninfective gastroenteritis and colitis, unspecified",Gastrointestinal,must
+Urinary tract infection,N39.0,"Urinary tract infection, site not specified",Genitourinary,must
+Dental caries,K02.9,"Dental caries, unspecified",Dental,must
+"Dermatitis, unspecified",L30.9,"Dermatitis, unspecified",Dermatologic,must
+Acne,L70.9,"Acne, unspecified",Dermatologic,must
+Refractive disorder,H52.7,"Disorder of refraction, unspecified",Vision,must
+Cataract,H25.9,"Senile cataract, unspecified",Vision,must
+Sensorineural hearing loss,H90.3,"Sensorineural hearing loss, bilateral",Hearing,must
+COVID-19,U07.1,"COVID-19, virus identified",Infectious,must
+"Viral infection, unspecified",B34.9,"Viral infection, unspecified",Infectious,must
+"Viral pneumonia, unspecified",J12.9,"Viral pneumonia, unspecified",Infectious,auto
+"Haemophilus influenzae infection, unspecified site",A49.2,"Haemophilus influenzae infection, unspecified site",Respiratory,auto
+"Acute viral hepatitis, unspecified",B17.9,"Acute viral hepatitis, unspecified",Gastrointestinal,auto
+"Chronic viral hepatitis, unspecified",B18.9,"Chronic viral hepatitis, unspecified",Gastrointestinal,auto
+Unspecified viral hepatitis with hepatic coma,B19.0,Unspecified viral hepatitis with hepatic coma,Gastrointestinal,auto
+Unspecified viral hepatitis without hepatic coma,B19.9,Unspecified viral hepatitis without hepatic coma,Gastrointestinal,auto
+"Viral conjunctivitis, unspecified",B30.9,"Viral conjunctivitis, unspecified",Vision,auto
+"Hypothyroidism, unspecified",E03.9,"Hypothyroidism, unspecified",Metabolic,auto
+Unspecified diabetes mellitus: With renal complications,E14.2,Unspecified diabetes mellitus: With renal complications,Metabolic,auto
+"Dementia in Alzheimer disease, unspecified",F00.9,"Dementia in Alzheimer disease, unspecified",Neurological,auto
+"Otitis externa, unspecified",H60.9,"Otitis externa, unspecified",Respiratory,auto
+"Nonsuppurative otitis media, unspecified",H65.9,"Nonsuppurative otitis media, unspecified",Respiratory,auto
+"Suppurative otitis media, unspecified",H66.4,"Suppurative otitis media, unspecified",Respiratory,auto
+"Otitis media, unspecified",H66.9,"Otitis media, unspecified",Respiratory,auto
+"Influenza with pneumonia, seasonal influenza virus identified",J10.0,"Influenza with pneumonia, seasonal influenza virus identified",Respiratory,auto
+"Influenza with pneumonia, virus not identified",J11.0,"Influenza with pneumonia, virus not identified",Respiratory,auto
+Parainfluenza virus pneumonia,J12.2,Parainfluenza virus pneumonia,Respiratory,auto
+Pneumonia due to Haemophilus influenzae,J14,Pneumonia due to Haemophilus influenzae,Respiratory,auto
+"Bacterial pneumonia, unspecified",J15.9,"Bacterial pneumonia, unspecified",Respiratory,auto
+"Bronchopneumonia, unspecified",J18.0,"Bronchopneumonia, unspecified",Respiratory,auto
+"Lobar pneumonia, unspecified",J18.1,"Lobar pneumonia, unspecified",Respiratory,auto
+"Hypostatic pneumonia, unspecified",J18.2,"Hypostatic pneumonia, unspecified",Respiratory,auto
+"Other pneumonia, organism unspecified",J18.8,"Other pneumonia, organism unspecified",Respiratory,auto
+"Peptic ulcer, site unspecified: Acute with haemorrhage",K27.0,"Peptic ulcer, site unspecified: Acute with haemorrhage",Gastrointestinal,auto
+"Peptic ulcer, site unspecified: Acute with perforation",K27.1,"Peptic ulcer, site unspecified: Acute with perforation",Gastrointestinal,auto
+"Peptic ulcer, site unspecified: Acute with both haemorrhage and perforation",K27.2,"Peptic ulcer, site unspecified: Acute with both haemorrhage and perforation",Gastrointestinal,auto
+"Peptic ulcer, site unspecified: Acute without haemorrhage or perforation",K27.3,"Peptic ulcer, site unspecified: Acute without haemorrhage or perforation",Gastrointestinal,auto
+"Peptic ulcer, site unspecified: Chronic or unspecified with haemorrhage",K27.4,"Peptic ulcer, site unspecified: Chronic or unspecified with haemorrhage",Gastrointestinal,auto
+"Peptic ulcer, site unspecified: Chronic or unspecified with perforation",K27.5,"Peptic ulcer, site unspecified: Chronic or unspecified with perforation",Gastrointestinal,auto
+"Peptic ulcer, site unspecified: Chronic or unspecified with both haemorrhage and perforation",K27.6,"Peptic ulcer, site unspecified: Chronic or unspecified with both haemorrhage and perforation",Gastrointestinal,auto
+"Peptic ulcer, site unspecified: Chronic without haemorrhage or perforation",K27.7,"Peptic ulcer, site unspecified: Chronic without haemorrhage or perforation",Gastrointestinal,auto
+"Peptic ulcer, site unspecified: Unspecified as acute or chronic, without haemorrhage or perforation",K27.9,"Peptic ulcer, site unspecified: Unspecified as acute or chronic, without haemorrhage or perforation",Gastrointestinal,auto
+Sprain and strain of joints and ligaments of other and unspecified parts of head,S03.5,Sprain and strain of joints and ligaments of other and unspecified parts of head,Musculoskeletal,auto
+Sprain and strain of joints and ligaments of other and unspecified parts of neck,S13.6,Sprain and strain of joints and ligaments of other and unspecified parts of neck,Musculoskeletal,auto
+Sprain and strain of other and unspecified parts of thorax,S23.5,Sprain and strain of other and unspecified parts of thorax,Musculoskeletal,auto
+Sprain and strain of other and unspecified parts of lumbar spine and pelvis,S33.7,Sprain and strain of other and unspecified parts of lumbar spine and pelvis,Musculoskeletal,auto
+Sprain and strain of other and unspecified parts of shoulder girdle,S43.7,Sprain and strain of other and unspecified parts of shoulder girdle,Musculoskeletal,auto
+Sprain and strain of other and unspecified parts of hand,S63.7,Sprain and strain of other and unspecified parts of hand,Musculoskeletal,auto
+Sprain and strain of other and unspecified parts of knee,S83.6,Sprain and strain of other and unspecified parts of knee,Musculoskeletal,auto
+Sprain and strain of other and unspecified parts of foot,S93.6,Sprain and strain of other and unspecified parts of foot,Musculoskeletal,auto
+"Multiple dislocations, sprains and strains, unspecified",T03.9,"Multiple dislocations, sprains and strains, unspecified",Musculoskeletal,auto
+"Dislocation, sprain and strain of unspecified joint and ligament of trunk",T09.2,"Dislocation, sprain and strain of unspecified joint and ligament of trunk",Musculoskeletal,auto
+"Dislocation, sprain and strain of unspecified joint and ligament of upper limb, level unspecified",T11.2,"Dislocation, sprain and strain of unspecified joint and ligament of upper limb, level unspecified",Musculoskeletal,auto
+"Dislocation, sprain and strain of unspecified joint and ligament of lower limb, level unspecified",T13.2,"Dislocation, sprain and strain of unspecified joint and ligament of lower limb, level unspecified",Musculoskeletal,auto
+"Dislocation, sprain and strain of unspecified body region",T14.3,"Dislocation, sprain and strain of unspecified body region",Musculoskeletal,auto
+"Viral intestinal infection, unspecified",A08.4,"Viral intestinal infection, unspecified",Infectious,auto
+"Tuberculosis of lung, confirmed by unspecified means",A15.3,"Tuberculosis of lung, confirmed by unspecified means",Infectious,auto
+"Respiratory tuberculosis unspecified, confirmed bacteriologically and histologically",A15.9,"Respiratory tuberculosis unspecified, confirmed bacteriologically and histologically",Infectious,auto
+"Respiratory tuberculosis unspecified, without mention of bacteriological or histological confirmation",A16.9,"Respiratory tuberculosis unspecified, without mention of bacteriological or histological confirmation",Infectious,auto
+"Tuberculosis of nervous system, unspecified",A17.9,"Tuberculosis of nervous system, unspecified",Infectious,auto
+"Acute miliary tuberculosis, unspecified",A19.2,"Acute miliary tuberculosis, unspecified",Infectious,auto
+"Miliary tuberculosis, unspecified",A19.9,"Miliary tuberculosis, unspecified",Infectious,auto
+"Chlamydial infection of genitourinary tract, unspecified",A56.2,"Chlamydial infection of genitourinary tract, unspecified",Genitourinary,auto
+"Anogenital herpesviral infection, unspecified",A60.9,"Anogenital herpesviral infection, unspecified",Infectious,auto
+"Mosquito-borne viral encephalitis, unspecified",A83.9,"Mosquito-borne viral encephalitis, unspecified",Infectious,auto
+"Tick-borne viral encephalitis, unspecified",A84.9,"Tick-borne viral encephalitis, unspecified",Infectious,auto
+"Arthropod-borne viral encephalitis, unspecified",A85.2,"Arthropod-borne viral encephalitis, unspecified",Infectious,auto
+Unspecified viral encephalitis,A86,Unspecified viral encephalitis,Infectious,auto
+"Viral meningitis, unspecified",A87.9,"Viral meningitis, unspecified",Infectious,auto
+Unspecified viral infection of central nervous system,A89,Unspecified viral infection of central nervous system,Infectious,auto
+"Mosquito-borne viral fever, unspecified",A92.9,"Mosquito-borne viral fever, unspecified",Infectious,auto
+Unspecified arthropod-borne viral fever,A94,Unspecified arthropod-borne viral fever,Infectious,auto
+"Arenaviral haemorrhagic fever, unspecified",A96.9,"Arenaviral haemorrhagic fever, unspecified",Infectious,auto
+"Dengue, unspecified",A97.9,"Dengue, unspecified",Infectious,auto
+Unspecified viral haemorrhagic fever,A99,Unspecified viral haemorrhagic fever,Infectious,auto
+"Herpesviral infection, unspecified",B00.9,"Herpesviral infection, unspecified",Infectious,auto
+Unspecified viral infection characterized by skin and mucous membrane lesions,B09,Unspecified viral infection characterized by skin and mucous membrane lesions,Infectious,auto
+Chronic viral hepatitis B with delta-agent: other and unspecified phase,B18.09,Chronic viral hepatitis B with delta-agent: other and unspecified phase,Gastrointestinal,auto
+Chronic viral hepatitis B without delta-agent: other and unspecified phase,B18.19,Chronic viral hepatitis B without delta-agent: other and unspecified phase,Gastrointestinal,auto
+"Cytomegaloviral disease, unspecified",B25.9,"Cytomegaloviral disease, unspecified",Infectious,auto
+Other viral infections of unspecified site,B34.8,Other viral infections of unspecified site,Infectious,auto
+"Plasmodium falciparum malaria, unspecified",B50.9,"Plasmodium falciparum malaria, unspecified",Infectious,auto
+Unspecified malaria,B54,Unspecified malaria,Infectious,auto
+Sequelae of respiratory and unspecified tuberculosis,B90.9,Sequelae of respiratory and unspecified tuberculosis,Infectious,auto
+"Refractory anaemia, unspecified",D46.4,"Refractory anaemia, unspecified",Hematologic,auto
+"Vitamin B12 deficiency anaemia, unspecified",D51.9,"Vitamin B12 deficiency anaemia, unspecified",Hematologic,auto
+"Folate deficiency anaemia, unspecified",D52.9,"Folate deficiency anaemia, unspecified",Hematologic,auto
+"Nutritional anaemia, unspecified",D53.9,"Nutritional anaemia, unspecified",Hematologic,auto
+"Anaemia due to enzyme disorder, unspecified",D55.9,"Anaemia due to enzyme disorder, unspecified",Hematologic,auto
+"Acquired haemolytic anaemia, unspecified",D59.9,"Acquired haemolytic anaemia, unspecified",Hematologic,auto
+"Aplastic anaemia, unspecified",D61.9,"Aplastic anaemia, unspecified",Hematologic,auto
+"Anaemia, unspecified",D64.9,"Anaemia, unspecified",Hematologic,auto
+"Thyroiditis, unspecified",E06.9,"Thyroiditis, unspecified",Metabolic,auto
+"Disorder of thyroid, unspecified",E07.9,"Disorder of thyroid, unspecified",Metabolic,auto
+Type 1 diabetes mellitus: With unspecified complications,E10.8,Type 1 diabetes mellitus: With unspecified complications,Metabolic,auto
+Type 2 diabetes mellitus: With unspecified complications,E11.8,Type 2 diabetes mellitus: With unspecified complications,Metabolic,auto
+Malnutrition-related diabetes mellitus: With unspecified complications,E12.8,Malnutrition-related diabetes mellitus: With unspecified complications,Metabolic,auto
+Other specified diabetes mellitus: With unspecified complications,E13.8,Other specified diabetes mellitus: With unspecified complications,Metabolic,auto
+Unspecified diabetes mellitus: With coma,E14.0,Unspecified diabetes mellitus: With coma,Metabolic,auto
+Unspecified diabetes mellitus: With ketoacidosis,E14.1,Unspecified diabetes mellitus: With ketoacidosis,Metabolic,auto
+Unspecified diabetes mellitus: With ophthalmic complications,E14.3,Unspecified diabetes mellitus: With ophthalmic complications,Metabolic,auto
+Unspecified diabetes mellitus: With neurological complications,E14.4,Unspecified diabetes mellitus: With neurological complications,Metabolic,auto
+Unspecified diabetes mellitus: With peripheral circulatory complications,E14.5,Unspecified diabetes mellitus: With peripheral circulatory complications,Metabolic,auto
+Unspecified diabetes mellitus: With other specified complications,E14.6,Unspecified diabetes mellitus: With other specified complications,Metabolic,auto
+Unspecified diabetes mellitus: With multiple complications,E14.7,Unspecified diabetes mellitus: With multiple complications,Metabolic,auto
+Unspecified diabetes mellitus: With unspecified complications,E14.8,Unspecified diabetes mellitus: With unspecified complications,Metabolic,auto
+Unspecified diabetes mellitus: Without complications,E14.9,Unspecified diabetes mellitus: Without complications,Metabolic,auto
+"Hypoparathyroidism, unspecified",E20.9,"Hypoparathyroidism, unspecified",Metabolic,auto
+"Hyperparathyroidism, unspecified",E21.3,"Hyperparathyroidism, unspecified",Metabolic,auto
+"Disorder of parathyroid gland, unspecified",E21.5,"Disorder of parathyroid gland, unspecified",Metabolic,auto
+"Disorder of adrenal gland, unspecified",E27.9,"Disorder of adrenal gland, unspecified",Genitourinary,auto
+"Vascular dementia, unspecified",F01.9,"Vascular dementia, unspecified",Neurological,auto
+Unspecified dementia,F03,Unspecified dementia,Neurological,auto
+"Schizophrenia, unspecified",F20.9,"Schizophrenia, unspecified",Mental health,auto
+"Bipolar affective disorder, unspecified",F31.9,"Bipolar affective disorder, unspecified",Mental health,auto
+"Recurrent depressive disorder, unspecified",F33.9,"Recurrent depressive disorder, unspecified",Mental health,auto
+"Phobic anxiety disorder, unspecified",F40.9,"Phobic anxiety disorder, unspecified",Mental health,auto
+"Secondary parkinsonism, unspecified",G21.9,"Secondary parkinsonism, unspecified",Neurological,auto
+"Alzheimer disease, unspecified",G30.9,"Alzheimer disease, unspecified",Neurological,auto
+"Grand mal seizures, unspecified (with or without petit mal)",G40.6,"Grand mal seizures, unspecified (with or without petit mal)",Neurological,auto
+"Petit mal, unspecified, without grand mal seizures",G40.7,"Petit mal, unspecified, without grand mal seizures",Neurological,auto
+"Epilepsy, unspecified",G40.9,"Epilepsy, unspecified",Neurological,auto
+"Transient cerebral ischaemic attack, unspecified",G45.9,"Transient cerebral ischaemic attack, unspecified",Cardiovascular,auto
+"Mononeuropathy of upper limb, unspecified",G56.9,"Mononeuropathy of upper limb, unspecified",Neurological,auto
+"Mononeuropathy of lower limb, unspecified",G57.9,"Mononeuropathy of lower limb, unspecified",Neurological,auto
+"Mononeuropathy, unspecified",G58.9,"Mononeuropathy, unspecified",Neurological,auto
+"Inflammatory polyneuropathy, unspecified",G61.9,"Inflammatory polyneuropathy, unspecified",Neurological,auto
+"Polyneuropathy, unspecified",G62.9,"Polyneuropathy, unspecified",Neurological,auto
+"Acute conjunctivitis, unspecified",H10.3,"Acute conjunctivitis, unspecified",Vision,auto
+"Conjunctivitis, unspecified",H10.9,"Conjunctivitis, unspecified",Vision,auto
+"Cataract, unspecified",H26.9,"Cataract, unspecified",Vision,auto
+"Glaucoma, unspecified",H40.9,"Glaucoma, unspecified",Vision,auto
+Otitis externa in viral diseases classified elsewhere,H62.1,Otitis externa in viral diseases classified elsewhere,Respiratory,auto
+Chronic tubotympanic suppurative otitis media,H66.1,Chronic tubotympanic suppurative otitis media,Respiratory,auto
+Otitis media in viral diseases classified elsewhere,H67.1,Otitis media in viral diseases classified elsewhere,Respiratory,auto
+"Perforation of tympanic membrane, unspecified",H72.9,"Perforation of tympanic membrane, unspecified",Mental health,auto
+"Disorder of tympanic membrane, unspecified",H73.9,"Disorder of tympanic membrane, unspecified",Mental health,auto
+"Conductive hearing loss, unspecified",H90.2,"Conductive hearing loss, unspecified",Hearing,auto
+"Sensorineural hearing loss, unspecified",H90.5,"Sensorineural hearing loss, unspecified",Hearing,auto
+"Mixed conductive and sensorineural hearing loss, unspecified",H90.8,"Mixed conductive and sensorineural hearing loss, unspecified",Hearing,auto
+"Hearing loss, unspecified",H91.9,"Hearing loss, unspecified",Hearing,auto
+"Hypertensive heart and renal disease, unspecified",I13.9,"Hypertensive heart and renal disease, unspecified",Genitourinary,auto
+"Secondary hypertension, unspecified",I15.9,"Secondary hypertension, unspecified",Cardiovascular,auto
+"Angina pectoris, unspecified",I20.9,"Angina pectoris, unspecified",Cardiovascular,auto
+Acute transmural myocardial infarction of unspecified site,I21.3,Acute transmural myocardial infarction of unspecified site,Cardiovascular,auto
+"Acute myocardial infarction, unspecified",I21.9,"Acute myocardial infarction, unspecified",Cardiovascular,auto
+Subsequent myocardial infarction of unspecified site,I22.9,Subsequent myocardial infarction of unspecified site,Cardiovascular,auto
+"Acute ischaemic heart disease, unspecified",I24.9,"Acute ischaemic heart disease, unspecified",Cardiovascular,auto
+"Chronic ischaemic heart disease, unspecified",I25.9,"Chronic ischaemic heart disease, unspecified",Cardiovascular,auto
+"Atrial fibrillation and atrial flutter, unspecified",I48.9,"Atrial fibrillation and atrial flutter, unspecified",Cardiovascular,auto
+"Acute sinusitis, unspecified",J01.9,"Acute sinusitis, unspecified",Respiratory,auto
+"Acute pharyngitis, unspecified",J02.9,"Acute pharyngitis, unspecified",Respiratory,auto
+"Acute tonsillitis, unspecified",J03.9,"Acute tonsillitis, unspecified",Respiratory,auto
+Adenoviral pneumonia,J12.0,Adenoviral pneumonia,Infectious,auto
+Other viral pneumonia,J12.8,Other viral pneumonia,Infectious,auto
+Pneumonia in viral diseases classified elsewhere,J17.1,Pneumonia in viral diseases classified elsewhere,Infectious,auto
+Acute bronchitis due to Mycoplasma pneumoniae,J20.0,Acute bronchitis due to Mycoplasma pneumoniae,Respiratory,auto
+Acute bronchitis due to Haemophilus influenzae,J20.1,Acute bronchitis due to Haemophilus influenzae,Respiratory,auto
+Acute bronchitis due to parainfluenza virus,J20.4,Acute bronchitis due to parainfluenza virus,Respiratory,auto
+"Chronic sinusitis, unspecified",J32.9,"Chronic sinusitis, unspecified",Respiratory,auto
+"Upper respiratory tract hypersensitivity reaction, site unspecified",J39.3,"Upper respiratory tract hypersensitivity reaction, site unspecified",Respiratory,auto
+"Disease of upper respiratory tract, unspecified",J39.9,"Disease of upper respiratory tract, unspecified",Respiratory,auto
+Unspecified chronic bronchitis,J42,Unspecified chronic bronchitis,Respiratory,auto
+"Chronic obstructive pulmonary disease with acute exacerbation, unspecified",J44.1,"Chronic obstructive pulmonary disease with acute exacerbation, unspecified",Respiratory,auto
+"Asthma, unspecified",J45.9,"Asthma, unspecified",Respiratory,auto
+"Periodontal disease, unspecified",K05.6,"Periodontal disease, unspecified",Dental,auto
+Gastric ulcer: Chronic or unspecified with haemorrhage,K25.4,Gastric ulcer: Chronic or unspecified with haemorrhage,Gastrointestinal,auto
+Gastric ulcer: Chronic or unspecified with perforation,K25.5,Gastric ulcer: Chronic or unspecified with perforation,Gastrointestinal,auto
+Gastric ulcer: Chronic or unspecified with both haemorrhage and perforation,K25.6,Gastric ulcer: Chronic or unspecified with both haemorrhage and perforation,Gastrointestinal,auto
+"Gastric ulcer: Unspecified as acute or chronic, without haemorrhage or perforation",K25.9,"Gastric ulcer: Unspecified as acute or chronic, without haemorrhage or perforation",Gastrointestinal,auto
+Duodenal ulcer: Chronic or unspecified with haemorrhage,K26.4,Duodenal ulcer: Chronic or unspecified with haemorrhage,Gastrointestinal,auto
+Duodenal ulcer: Chronic or unspecified with perforation,K26.5,Duodenal ulcer: Chronic or unspecified with perforation,Gastrointestinal,auto
+Duodenal ulcer: Chronic or unspecified with both haemorrhage and perforation,K26.6,Duodenal ulcer: Chronic or unspecified with both haemorrhage and perforation,Gastrointestinal,auto
+"Duodenal ulcer: Unspecified as acute or chronic, without haemorrhage or perforation",K26.9,"Duodenal ulcer: Unspecified as acute or chronic, without haemorrhage or perforation",Gastrointestinal,auto
+Gastrojejunal ulcer: Chronic or unspecified with haemorrhage,K28.4,Gastrojejunal ulcer: Chronic or unspecified with haemorrhage,Gastrointestinal,auto
+Gastrojejunal ulcer: Chronic or unspecified with perforation,K28.5,Gastrojejunal ulcer: Chronic or unspecified with perforation,Gastrointestinal,auto
+Gastrojejunal ulcer: Chronic or unspecified with both haemorrhage and perforation,K28.6,Gastrojejunal ulcer: Chronic or unspecified with both haemorrhage and perforation,Gastrointestinal,auto
+"Gastrojejunal ulcer: Unspecified as acute or chronic, without haemorrhage or perforation",K28.9,"Gastrojejunal ulcer: Unspecified as acute or chronic, without haemorrhage or perforation",Gastrointestinal,auto
+"Chronic gastritis, unspecified",K29.5,"Chronic gastritis, unspecified",Gastrointestinal,auto
+"Gastritis, unspecified",K29.7,"Gastritis, unspecified",Gastrointestinal,auto
+"Ulcerative colitis, unspecified",K51.9,"Ulcerative colitis, unspecified",Gastrointestinal,auto
+"Chronic hepatitis, unspecified",K73.9,"Chronic hepatitis, unspecified",Gastrointestinal,auto
+"Cholecystitis, unspecified",K81.9,"Cholecystitis, unspecified",Genitourinary,auto
+"Atopic dermatitis, unspecified",L20.9,"Atopic dermatitis, unspecified",Dermatologic,auto
+"Seborrhoeic dermatitis, unspecified",L21.9,"Seborrhoeic dermatitis, unspecified",Dermatologic,auto
+"Allergic contact dermatitis, unspecified cause",L23.9,"Allergic contact dermatitis, unspecified cause",Dermatologic,auto
+"Irritant contact dermatitis, unspecified cause",L24.9,"Irritant contact dermatitis, unspecified cause",Dermatologic,auto
+Unspecified contact dermatitis due to cosmetics,L25.0,Unspecified contact dermatitis due to cosmetics,Dermatologic,auto
+Unspecified contact dermatitis due to drugs in contact with skin,L25.1,Unspecified contact dermatitis due to drugs in contact with skin,Dermatologic,auto
+Unspecified contact dermatitis due to dyes,L25.2,Unspecified contact dermatitis due to dyes,Dermatologic,auto
+Unspecified contact dermatitis due to other chemical products,L25.3,Unspecified contact dermatitis due to other chemical products,Dermatologic,auto
+Unspecified contact dermatitis due to food in contact with skin,L25.4,Unspecified contact dermatitis due to food in contact with skin,Dermatologic,auto
+"Unspecified contact dermatitis due to plants, except food",L25.5,"Unspecified contact dermatitis due to plants, except food",Dermatologic,auto
+Unspecified contact dermatitis due to other agents,L25.8,Unspecified contact dermatitis due to other agents,Dermatologic,auto
+"Unspecified contact dermatitis, unspecified cause",L25.9,"Unspecified contact dermatitis, unspecified cause",Dermatologic,auto
+Dermatitis due to unspecified substance taken internally,L27.9,Dermatitis due to unspecified substance taken internally,Dermatologic,auto
+"Psoriasis, unspecified",L40.9,"Psoriasis, unspecified",Dermatologic,auto
+"Parapsoriasis, unspecified",L41.9,"Parapsoriasis, unspecified",Dermatologic,auto
+"Urticaria, unspecified",L50.9,"Urticaria, unspecified",Dermatologic,auto
+"Radiodermatitis, unspecified",L58.9,"Radiodermatitis, unspecified",Dermatologic,auto
+"Decubitus ulcer and pressure area, unspecified",L89.9,"Decubitus ulcer and pressure area, unspecified",Gastrointestinal,auto
+"Pyogenic arthritis, unspecified",M00.9,"Pyogenic arthritis, unspecified",Musculoskeletal,auto
+"Seropositive rheumatoid arthritis, unspecified",M05.9,"Seropositive rheumatoid arthritis, unspecified",Musculoskeletal,auto
+"Rheumatoid arthritis, unspecified",M06.9,"Rheumatoid arthritis, unspecified",Musculoskeletal,auto
+"Juvenile arthritis, unspecified",M08.9,"Juvenile arthritis, unspecified",Musculoskeletal,auto
+"Polyarthritis, unspecified",M13.0,"Polyarthritis, unspecified",Musculoskeletal,auto
+"Arthritis, unspecified",M13.9,"Arthritis, unspecified",Musculoskeletal,auto
+"Chronic tubulo-interstitial nephritis, unspecified",N11.9,"Chronic tubulo-interstitial nephritis, unspecified",Genitourinary,auto
+"Obstructive and reflux uropathy, unspecified",N13.9,"Obstructive and reflux uropathy, unspecified",Gastrointestinal,auto
+"Renal tubulo-interstitial disease, unspecified",N15.9,"Renal tubulo-interstitial disease, unspecified",Genitourinary,auto
+"Acute renal failure, unspecified",N17.9,"Acute renal failure, unspecified",Genitourinary,auto
+"Chronic kidney disease, unspecified",N18.9,"Chronic kidney disease, unspecified",Genitourinary,auto
+Unspecified kidney failure,N19,Unspecified kidney failure,Genitourinary,auto
+"Calculus of lower urinary tract, unspecified",N21.9,"Calculus of lower urinary tract, unspecified",Genitourinary,auto
+Unspecified renal colic,N23,Unspecified renal colic,Genitourinary,auto
+"Disorder resulting from impaired renal tubular function, unspecified",N25.9,"Disorder resulting from impaired renal tubular function, unspecified",Genitourinary,auto
+Unspecified contracted kidney,N26,Unspecified contracted kidney,Genitourinary,auto
+"Small kidney, unspecified",N27.9,"Small kidney, unspecified",Genitourinary,auto
+"Disorder of kidney and ureter, unspecified",N28.9,"Disorder of kidney and ureter, unspecified",Genitourinary,auto
+"Cystitis, unspecified",N30.9,"Cystitis, unspecified",Genitourinary,auto
+Other and unspecified abdominal pain,R10.4,Other and unspecified abdominal pain,Gastrointestinal,auto
+Sprain and strain of thyroid region,S13.5,Sprain and strain of thyroid region,Musculoskeletal,auto
+"Foreign body in genitourinary tract, part unspecified",T19.9,"Foreign body in genitourinary tract, part unspecified",Genitourinary,auto
+"Personal history of COVID-19, unspecified",U08.9,"Personal history of COVID-19, unspecified",Infectious,auto
+"Post COVID-19 condition, unspecified",U09.9,"Post COVID-19 condition, unspecified",Infectious,auto
+"Cholera, unspecified",A00.9,"Cholera, unspecified",Other,auto
+"Paratyphoid fever, unspecified",A01.4,"Paratyphoid fever, unspecified",Other,auto
+"Salmonella infection, unspecified",A02.9,"Salmonella infection, unspecified",Other,auto
+"Shigellosis, unspecified",A03.9,"Shigellosis, unspecified",Other,auto
+"Bacterial intestinal infection, unspecified",A04.9,"Bacterial intestinal infection, unspecified",Other,auto
+"Bacterial foodborne intoxication, unspecified",A05.9,"Bacterial foodborne intoxication, unspecified",Other,auto
+"Amoebiasis, unspecified",A06.9,"Amoebiasis, unspecified",Other,auto

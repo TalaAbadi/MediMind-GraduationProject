@@ -1,0 +1,50 @@
+
+<com.google.android.material.card.MaterialCardView
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="180dp"
+android:layout_marginBottom="12dp"
+app:cardCornerRadius="20dp"
+app:cardElevation="0dp"
+app:strokeWidth="1dp"
+app:strokeColor="#E9E2FF"
+app:cardBackgroundColor="@android:color/white">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="18dp"
+    android:orientation="vertical"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/tvDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="—"
+        android:textColor="#6A5A89"
+        android:textSize="12sp"/>
+
+    <TextView
+        android:id="@+id/tvFinalDx"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="—"
+        android:textColor="#3D008F"
+        android:textStyle="bold"
+        android:textSize="18sp"/>
+
+    <TextView
+        android:id="@+id/tvMeta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="—"
+        android:textColor="#6A5A89"
+        android:textSize="14sp"/>
+
+</LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

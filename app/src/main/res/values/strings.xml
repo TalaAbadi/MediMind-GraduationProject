@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MediMind-V2</string>
+    <string name="default_web_client_id">656827398134-kcnh9h6qc25os8nv4690mcdbvmqq240m.apps.googleusercontent.com</string>
+    <string name="save_close"><![CDATA[Save & Close]]></string>
+</resources>

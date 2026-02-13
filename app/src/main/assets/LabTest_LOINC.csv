@@ -1,0 +1,41 @@
+test_name,loinc_code,component,property,system
+Complete Blood Count (CBC),57021-8,CBC panel,Panel,Bld
+Hemoglobin,718-7,Hemoglobin,MCnc,Bld
+Hematocrit,4544-3,Hematocrit,VFr,Bld
+White Blood Cell Count,6690-2,Leukocytes,NCnc,Bld
+Platelet Count,777-3,Platelets,NCnc,Bld
+Mean Corpuscular Volume,787-2,MCV,EntVol,RBC
+Erythrocyte Sedimentation Rate,4537-7,ESR,Vel,Bld
+Glucose,2345-7,Glucose,MCnc,Ser/Plas
+Blood Urea Nitrogen,3094-0,Urea nitrogen,MCnc,Ser/Plas
+Creatinine,2160-0,Creatinine,MCnc,Ser/Plas
+Sodium,2951-2,Sodium,SCnc,Ser/Plas
+Potassium,2823-3,Potassium,SCnc,Ser/Plas
+Chloride,2075-0,Chloride,SCnc,Ser/Plas
+Calcium,17861-6,Calcium,MCnc,Ser/Plas
+CO2 / Bicarbonate,2028-9,Carbon dioxide,MCnc,Ser/Plas
+Alanine Aminotransferase (ALT),1742-6,Alanine aminotransferase,CCnc,Ser/Plas
+Aspartate Aminotransferase (AST),1920-8,Aspartate aminotransferase,CCnc,Ser/Plas
+Alkaline Phosphatase,6768-6,Alkaline phosphatase,CCnc,Ser/Plas
+Total Bilirubin,1975-2,Bilirubin.total,MCnc,Ser/Plas
+Albumin,1751-7,Albumin,MCnc,Ser/Plas
+Total Protein,2885-2,Protein.total,MCnc,Ser/Plas
+Troponin I,42757-5,Troponin I,MCnc,Ser/Plas
+Creatine Kinase,2157-6,Creatine kinase,CCnc,Ser/Plas
+C-Reactive Protein,1988-5,C reactive protein,MCnc,Ser/Plas
+D-Dimer,48065-7,D dimer,MCnc,Plas
+Total Cholesterol,2093-3,Cholesterol,MCnc,Ser/Plas
+LDL Cholesterol,13457-7,Cholesterol in LDL,MCnc,Ser/Plas
+HDL Cholesterol,2085-9,Cholesterol in HDL,MCnc,Ser/Plas
+Triglycerides,2571-8,Triglyceride,MCnc,Ser/Plas
+Hemoglobin A1c,4548-4,Hemoglobin A1c,MFr,Bld
+Thyroid Stimulating Hormone (TSH),3016-3,Thyrotropin,MCnc,Ser/Plas
+Free T4,3024-7,Thyroxine.free,MCnc,Ser/Plas
+Insulin,20448-7,Insulin,MCnc,Ser/Plas
+Urinalysis,24356-8,Urinalysis complete,Panel,Urine
+Urine Protein,2888-6,Protein,MCnc,Urine
+Urine Glucose,5792-7,Glucose,MCnc,Urine
+Urine Ketones,5797-6,Ketones,MCnc,Urine
+Prothrombin Time (PT),5902-2,Prothrombin time,Time,Plas
+INR,6301-6,INR,Ratio,Plas
+aPTT,3173-2,aPTT,Time,Plas

@@ -1,0 +1,101 @@
+id,display,entry_type,category,search_terms,is_class,notes,search_norm
+ALG001,Penicillin (class),drug_class,Antibiotic,penicillin|pcn|beta lactam|benzylpenicillin|pen-v,TRUE,Common class label; consider linking to ingredients.,penicillin class penicillin pcn beta lactam benzylpenicillin pen-v
+ALG002,Amoxicillin,drug,Antibiotic,amoxicillin|amox|amoxil,FALSE,,amoxicillin amoxicillin amox amoxil
+ALG003,Ampicillin,drug,Antibiotic,ampicillin|ampi|principen,FALSE,,ampicillin ampicillin ampi principen
+ALG004,Cephalosporins (class),drug_class,Antibiotic,cephalosporin|cef|keflex|rocephin|ancef,TRUE,,cephalosporins class cephalosporin cef keflex rocephin ancef
+ALG005,Cephalexin,drug,Antibiotic,cephalexin|cefalexin|keflex,FALSE,,cephalexin cephalexin cefalexin keflex
+ALG006,Cefazolin,drug,Antibiotic,cefazolin|ancef,FALSE,,cefazolin cefazolin ancef
+ALG007,Ceftriaxone,drug,Antibiotic,ceftriaxone|rocephin,FALSE,,ceftriaxone ceftriaxone rocephin
+ALG008,Sulfonamide antibiotics (Sulfa) (class),drug_class,Antibiotic,sulfa|sulfonamide|tmp-smx|bactrim|septra,TRUE,,sulfonamide antibiotics sulfa class sulfa sulfonamide tmp-smx bactrim septra
+ALG009,Trimethoprim/Sulfamethoxazole (TMP‑SMX),drug,Antibiotic,trimethoprim|sulfamethoxazole|tmp-smx|bactrim|septra,FALSE,,trimethoprim/sulfamethoxazole tmp smx trimethoprim sulfamethoxazole tmp-smx bactrim septra
+ALG010,Macrolides (class),drug_class,Antibiotic,macrolide|azithromycin|clarithromycin|erythromycin,TRUE,,macrolides class macrolide azithromycin clarithromycin erythromycin
+ALG011,Azithromycin,drug,Antibiotic,azithromycin|zithromax|z-pack,FALSE,,azithromycin azithromycin zithromax z-pack
+ALG012,Clarithromycin,drug,Antibiotic,clarithromycin|biaxin,FALSE,,clarithromycin clarithromycin biaxin
+ALG013,Erythromycin,drug,Antibiotic,erythromycin|e-mycin,FALSE,,erythromycin erythromycin e-mycin
+ALG014,Fluoroquinolones (class),drug_class,Antibiotic,fluoroquinolone|cipro|levo|avelox,TRUE,,fluoroquinolones class fluoroquinolone cipro levo avelox
+ALG015,Ciprofloxacin,drug,Antibiotic,ciprofloxacin|cipro,FALSE,,ciprofloxacin ciprofloxacin cipro
+ALG016,Levofloxacin,drug,Antibiotic,levofloxacin|levaquin|levo,FALSE,,levofloxacin levofloxacin levaquin levo
+ALG017,Tetracyclines (class),drug_class,Antibiotic,tetracycline|doxycycline|minocycline,TRUE,,tetracyclines class tetracycline doxycycline minocycline
+ALG018,Doxycycline,drug,Antibiotic,doxycycline|vibramycin|doryx,FALSE,,doxycycline doxycycline vibramycin doryx
+ALG019,Clindamycin,drug,Antibiotic,clindamycin|cleocin,FALSE,,clindamycin clindamycin cleocin
+ALG020,Vancomycin,drug,Antibiotic,vancomycin|vanc,FALSE,,vancomycin vancomycin vanc
+ALG021,Metronidazole,drug,Antibiotic,metronidazole|flagyl,FALSE,,metronidazole metronidazole flagyl
+ALG022,Nitrofurantoin,drug,Antibiotic,nitrofurantoin|macrobid|macrodantin,FALSE,,nitrofurantoin nitrofurantoin macrobid macrodantin
+ALG023,Carbapenems (class),drug_class,Antibiotic,carbapenem|meropenem|imipenem,TRUE,,carbapenems class carbapenem meropenem imipenem
+ALG024,Meropenem,drug,Antibiotic,meropenem|merrem,FALSE,,meropenem meropenem merrem
+ALG025,Imipenem/Cilastatin,drug,Antibiotic,imipenem|cilastatin|primaxin,FALSE,,imipenem/cilastatin imipenem cilastatin primaxin
+ALG026,Linezolid,drug,Antibiotic,linezolid|zyvox,FALSE,,linezolid linezolid zyvox
+ALG027,NSAIDs (class),drug_class,Analgesic,nsaid|nonsteroidal|ibuprofen|naproxen|diclofenac|aspirin,TRUE,Common intolerance/allergy group.,nsaids class nsaid nonsteroidal ibuprofen naproxen diclofenac aspirin
+ALG028,Aspirin,drug,Analgesic,aspirin|asa,FALSE,,aspirin aspirin asa
+ALG029,Ibuprofen,drug,Analgesic,ibuprofen|advil|motrin,FALSE,,ibuprofen ibuprofen advil motrin
+ALG030,Naproxen,drug,Analgesic,naproxen|aleve|naprosyn,FALSE,,naproxen naproxen aleve naprosyn
+ALG031,Diclofenac,drug,Analgesic,diclofenac|voltaren,FALSE,,diclofenac diclofenac voltaren
+ALG032,Ketorolac,drug,Analgesic,ketorolac|toradol,FALSE,,ketorolac ketorolac toradol
+ALG033,Acetaminophen (Paracetamol),drug,Analgesic,acetaminophen|paracetamol|tylenol|apap,FALSE,Often intolerance rather than allergy.,acetaminophen paracetamol acetaminophen paracetamol tylenol apap
+ALG034,Opioids (class),drug_class,Analgesic,opioid|morphine|codeine|oxycodone|hydrocodone|fentanyl|tramadol,TRUE,May represent adverse effect rather than true allergy.,opioids class opioid morphine codeine oxycodone hydrocodone fentanyl tramadol
+ALG035,Morphine,drug,Analgesic,morphine,FALSE,,morphine morphine
+ALG036,Codeine,drug,Analgesic,codeine,FALSE,,codeine codeine
+ALG037,Hydrocodone,drug,Analgesic,hydrocodone|norco|vicodin,FALSE,,hydrocodone hydrocodone norco vicodin
+ALG038,Oxycodone,drug,Analgesic,oxycodone|oxycontin|percocet,FALSE,,oxycodone oxycodone oxycontin percocet
+ALG039,Fentanyl,drug,Analgesic,fentanyl|duragesic,FALSE,,fentanyl fentanyl duragesic
+ALG040,Tramadol,drug,Analgesic,tramadol|ultram,FALSE,,tramadol tramadol ultram
+ALG041,Local anesthetics (class),drug_class,Anesthetic,local anesthetic|lidocaine|bupivacaine|procaine|novocain,TRUE,,local anesthetics class local anesthetic lidocaine bupivacaine procaine novocain
+ALG042,Lidocaine,drug,Anesthetic,lidocaine|lignocaine|xylocaine,FALSE,,lidocaine lidocaine lignocaine xylocaine
+ALG043,Bupivacaine,drug,Anesthetic,bupivacaine|marcaine,FALSE,,bupivacaine bupivacaine marcaine
+ALG044,Procaine,drug,Anesthetic,procaine|novocain,FALSE,,procaine procaine novocain
+ALG045,Iodinated contrast media,drug,Imaging agent,iodinated contrast|contrast dye|ct dye|iodine contrast,FALSE,Often recorded as 'contrast reaction'.,iodinated contrast media iodinated contrast contrast dye ct dye iodine contrast
+ALG046,Gadolinium contrast media,drug,Imaging agent,gadolinium|mri dye|gad contrast,FALSE,,gadolinium contrast media gadolinium mri dye gad contrast
+ALG047,Carbamazepine,drug,Neurology,carbamazepine|tegretol,FALSE,,carbamazepine carbamazepine tegretol
+ALG048,Phenytoin,drug,Neurology,phenytoin|dilantin,FALSE,,phenytoin phenytoin dilantin
+ALG049,Lamotrigine,drug,Neurology,lamotrigine|lamictal,FALSE,Higher rash risk; record reaction.,lamotrigine lamotrigine lamictal
+ALG050,Heparin,drug,Anticoagulant,heparin,FALSE,,heparin heparin
+ALG051,Enoxaparin,drug,Anticoagulant,enoxaparin|lovenox,FALSE,,enoxaparin enoxaparin lovenox
+ALG052,Warfarin,drug,Anticoagulant,warfarin|coumadin,FALSE,,warfarin warfarin coumadin
+ALG053,Apixaban,drug,Anticoagulant,apixaban|eliquis,FALSE,,apixaban apixaban eliquis
+ALG054,Rivaroxaban,drug,Anticoagulant,rivaroxaban|xarelto,FALSE,,rivaroxaban rivaroxaban xarelto
+ALG055,ACE inhibitors (class),drug_class,Cardiovascular,ace inhibitor|lisinopril|enalapril|captopril|ramipril,TRUE,Common angioedema association.,ace inhibitors class ace inhibitor lisinopril enalapril captopril ramipril
+ALG056,Lisinopril,drug,Cardiovascular,lisinopril|prinivil|zestril,FALSE,,lisinopril lisinopril prinivil zestril
+ALG057,Enalapril,drug,Cardiovascular,enalapril|vasotec,FALSE,,enalapril enalapril vasotec
+ALG058,ARBs (class),drug_class,Cardiovascular,arb|losartan|valsartan|candesartan,TRUE,,arbs class arb losartan valsartan candesartan
+ALG059,Losartan,drug,Cardiovascular,losartan|cozaar,FALSE,,losartan losartan cozaar
+ALG060,Prednisone,drug,Steroid,prednisone,FALSE,,prednisone prednisone
+ALG061,Dexamethasone,drug,Steroid,dexamethasone|decadron,FALSE,,dexamethasone dexamethasone decadron
+ALG062,Hydrocortisone,drug,Steroid,hydrocortisone|cortef,FALSE,,hydrocortisone hydrocortisone cortef
+ALG063,Fluconazole,drug,Antifungal,fluconazole|diflucan,FALSE,,fluconazole fluconazole diflucan
+ALG064,Amphotericin B,drug,Antifungal,amphotericin|ampho b,FALSE,,amphotericin b amphotericin ampho b
+ALG065,PPIs (class),drug_class,GI,ppi|omeprazole|pantoprazole|lansoprazole,TRUE,,ppis class ppi omeprazole pantoprazole lansoprazole
+ALG066,Omeprazole,drug,GI,omeprazole|prilosec,FALSE,,omeprazole omeprazole prilosec
+ALG067,Pantoprazole,drug,GI,pantoprazole|protonix,FALSE,,pantoprazole pantoprazole protonix
+ALG068,H2 blockers (class),drug_class,GI,h2 blocker|famotidine|ranitidine|cimetidine,TRUE,,h2 blockers class h2 blocker famotidine ranitidine cimetidine
+ALG069,Famotidine,drug,GI,famotidine|pepcid,FALSE,,famotidine famotidine pepcid
+ALG070,Ranitidine,drug,GI,ranitidine|zantac,FALSE,,ranitidine ranitidine zantac
+ALG071,Ondansetron,drug,GI,ondansetron|zofran,FALSE,,ondansetron ondansetron zofran
+ALG072,Metoclopramide,drug,GI,metoclopramide|reglan,FALSE,,metoclopramide metoclopramide reglan
+ALG073,Metformin,drug,Endocrine,metformin|glucophage,FALSE,,metformin metformin glucophage
+ALG074,Sulfonylureas (class),drug_class,Endocrine,sulfonylurea|glimepiride|glyburide|glipizide,TRUE,Not same as sulfonamide antibiotics.,sulfonylureas class sulfonylurea glimepiride glyburide glipizide
+ALG075,Glimepiride,drug,Endocrine,glimepiride|amaryl,FALSE,,glimepiride glimepiride amaryl
+ALG076,Insulin,drug,Endocrine,insulin,FALSE,,insulin insulin
+ALG077,Albuterol (Salbutamol),drug,Respiratory,albuterol|salbutamol|ventolin,FALSE,,albuterol salbutamol albuterol salbutamol ventolin
+ALG078,Montelukast,drug,Respiratory,montelukast|singulair,FALSE,,montelukast montelukast singulair
+ALG079,Cetirizine,drug,Allergy med,cetirizine|zyrtec,FALSE,,cetirizine cetirizine zyrtec
+ALG080,Loratadine,drug,Allergy med,loratadine|claritin,FALSE,,loratadine loratadine claritin
+ALG081,Diphenhydramine,drug,Allergy med,diphenhydramine|benadryl,FALSE,,diphenhydramine diphenhydramine benadryl
+ALG082,Allopurinol,drug,Rheumatology,allopurinol|zyloprim,FALSE,Severe rash risk; capture reaction.,allopurinol allopurinol zyloprim
+ALG083,Colchicine,drug,Rheumatology,colchicine|colcrys,FALSE,,colchicine colchicine colcrys
+ALG084,Statins (class),drug_class,Cardiovascular,statin|atorvastatin|simvastatin|rosuvastatin,TRUE,Often recorded as 'myalgia' intolerance.,statins class statin atorvastatin simvastatin rosuvastatin
+ALG085,Atorvastatin,drug,Cardiovascular,atorvastatin|lipitor,FALSE,,atorvastatin atorvastatin lipitor
+ALG086,Simvastatin,drug,Cardiovascular,simvastatin|zocor,FALSE,,simvastatin simvastatin zocor
+ALG087,Rosuvastatin,drug,Cardiovascular,rosuvastatin|crestor,FALSE,,rosuvastatin rosuvastatin crestor
+ALG088,Beta blockers (class),drug_class,Cardiovascular,beta blocker|metoprolol|propranolol|atenolol,TRUE,,beta blockers class beta blocker metoprolol propranolol atenolol
+ALG089,Metoprolol,drug,Cardiovascular,metoprolol|toprol|lopressor,FALSE,,metoprolol metoprolol toprol lopressor
+ALG090,Propranolol,drug,Cardiovascular,propranolol|inderal,FALSE,,propranolol propranolol inderal
+ALG091,Amlodipine,drug,Cardiovascular,amlodipine|norvasc,FALSE,,amlodipine amlodipine norvasc
+ALG092,SSRIs (class),drug_class,Psychiatry,ssri|sertraline|fluoxetine|citalopram,TRUE,Usually adverse effects.,ssris class ssri sertraline fluoxetine citalopram
+ALG093,Sertraline,drug,Psychiatry,sertraline|zoloft,FALSE,,sertraline sertraline zoloft
+ALG094,Fluoxetine,drug,Psychiatry,fluoxetine|prozac,FALSE,,fluoxetine fluoxetine prozac
+ALG095,Citalopram,drug,Psychiatry,citalopram|celexa,FALSE,,citalopram citalopram celexa
+ALG096,Benzodiazepines (class),drug_class,CNS,benzodiazepine|diazepam|lorazepam|clonazepam,TRUE,,benzodiazepines class benzodiazepine diazepam lorazepam clonazepam
+ALG097,Diazepam,drug,CNS,diazepam|valium,FALSE,,diazepam diazepam valium
+ALG098,Lorazepam,drug,CNS,lorazepam|ativan,FALSE,,lorazepam lorazepam ativan
+ALG099,Clonazepam,drug,CNS,clonazepam|klonopin,FALSE,,clonazepam clonazepam klonopin
+ALG100,Latex,non_drug,Material,latex|rubber,FALSE,Not a drug but common in 'allergies' list.,latex latex rubber
